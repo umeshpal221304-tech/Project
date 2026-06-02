@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>javascript</title>
+    <style>
+        body {
+            background-color: rgb(232, 116, 116);
+        }
+    </style>
+</head>
+<body>
+   <script>
+        var a = 5;
+        let b = 10;
+       function sum(){
+        var a = 5;
+        let b = 10;
+        console.log(a+b);
+       }
+       sum();
+       let Sum = function(){
+        var a = 45;
+        var b = 13;
+        console.log(a+b);
+       }
+       Sum();
+// even/odd check
+       function even_odd(num){
+        var a = prompt("Enter value of a ");
+        console.log(a);
+        if(a% 2 == 0){
+            console.log("even");
+        }else{
+            console.log("odd");
+        }
+       }
+       even_odd();
+// squar of a number
+       function square_number(num){
+        var a = prompt("Enter a value");
+        document.write(a*a);
+       }
+       square_number();
+       let name =prompt("enter your name"); //For uer input 
+       alert(name);// Scanning user input
+       
+    </script>
+</body>
+</html>

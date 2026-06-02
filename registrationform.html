@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <title>Registration Form</title>
+  <style>
+    body{
+        background-color: red;
+    }
+   </style>
+</head>
+ 
+<body>
+<form action="#">
+    <center>
+    <h1>Registration Form</h1><br><br>
+    <label for="">Name:</label>
+    <input type="text"><br><br>
+    <label for="email">Email Id</label>
+    <input id="email"type="email"><br><br>
+    <label for="pass">Password</label>
+    <input id="pass" type="Password"><br><br>
+    <label for="conformpass"> Conform Password</label>
+    <input type="password"> <br><br>
+    <label for="">Gender:</label>
+    <input id="Male" type="radio" name="gender">
+    <label for="Male">Male</label>
+    <input id="Female" type="radio" name="gender">
+    <label for="Female">Female</label>
+    <input id="transgender" type="radio" name="gender">
+    <label for="transgender">Transgender</label><br><br>
+    <label for="dob">DOB:</label>
+    <input id="dob" type="date"><br><br>
+    <lable>Address</lable>
+    <textarea></textarea><br><br>
+    <label>Course</label>
+    <select><br><br>
+    <Option>select Cours</Option>
+    <Option>BCA</Option>
+    <Option>MCA</Option>
+    <Option>BBA</Option>
+    <Option>MBA</Option>
+    <Option>B.SC</Option>
+    <Option>M.SC</Option>
+    <Option>BA</Option>
+    <Option>MA</Option>
+    <Option>B.TECH</Option>
+    <Option>M.TECH</Option>
+    <Option>O'LEVEL</Option>
+    </select><br><br>
+    <input type="submit">
+    <button id="Reset">Reset</button>
+    </center>
+</form>
+</body>
+<script>
+function fact(n){
+    fact=1;
+    for (i=1;i<=n;i++){
+        fact=fact*i;
+    }
+    return fact;
+}
+    let num=5;
+
+
+    console.log(fact(num));
+</script>
+</html>
